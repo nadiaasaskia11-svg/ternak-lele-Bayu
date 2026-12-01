@@ -1,4 +1,3 @@
-
 <nav class="navbar">
     <a href="index.php">Dashboard</a>
     <a href="pelanggan.php">Pelanggan</a>
